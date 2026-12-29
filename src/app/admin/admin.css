@@ -1,0 +1,12 @@
+.admin-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
+.field { display: block; margin: 1.25rem 0; font-weight: 600; }
+.field span { display: block; font-weight: 400; color: var(--soft-ink); }
+.field input:not([type="checkbox"]), .field select { display: block; width: 100%; min-height: 3rem; margin-top: 0.375rem; padding: 0 0.75rem; font-weight: 400; color: var(--ink); background: #fff; border: 2px solid var(--line); border-radius: 0.625rem; }
+.field select { font: inherit; font-weight: 400; }
+.field legend { color: var(--ink); }
+.field [aria-invalid="true"] { border-color: var(--red); }
+.small-button { display: inline-grid; place-items: center; min-height: 2.75rem; padding: 0 0.875rem; border: 2px solid var(--line); border-radius: 0.625rem; background: #fff; color: var(--ink); font-weight: 600; text-decoration: none; cursor: pointer; }
+.admin-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.card-body .warning { margin-top: 0.5rem; color: var(--red); font-weight: 600; }
+.back-link { display: inline-block; padding: 0.625rem 0; color: var(--green); font-weight: 600; }
+.message ul { margin: 0.25rem 0 0; padding-left: 1.25rem; }

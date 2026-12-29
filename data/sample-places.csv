@@ -1,0 +1,30 @@
+id,name,kind,type,area,latitude,longitude,moods,suits,budget_level,price_range,opening_hours,phone,whatsapp,photo,photo_permission,date_checked
+sample-a01,Sample Beach 1,activity,beach,Labadi,5.557,-0.148,beach|family fun|nature,alone|couple|friends|family,low,GHS 20-50,Daily 08:00-18:00,,,,no,2026-12-28
+sample-a02,Sample Beach 2,activity,beach,Teshie,5.579,-0.108,beach|nature,alone|couple|friends|family,low,GHS 10-40,Daily 07:00-19:00,,,,no,2026-12-28
+sample-a03,Sample Beach Bar 1,activity,bar,Labadi,5.558,-0.152,beach|nightlife|food,couple|friends,medium,GHS 120-250,Wed-Sun 16:00-02:00,,,,no,2026-12-28
+sample-a04,Sample Museum 1,activity,museum,Accra Central,5.549,-0.203,culture and history,alone|couple|friends|family,low,GHS 30-80,Tue-Sun 09:00-17:00,,,,no,2026-12-28
+sample-a05,Sample Heritage Walk 1,activity,tour,Jamestown,5.535,-0.211,culture and history|art,alone|couple|friends,medium,GHS 100-200,Mon-Sat 09:00-16:00,,,,no,2026-12-28
+sample-a06,Sample Monument 1,activity,monument,Accra Central,5.546,-0.204,culture and history|family fun,alone|couple|friends|family,low,GHS 20-60,Daily 09:00-17:00,,,,no,2026-12-28
+sample-a07,Sample Gallery 1,activity,gallery,Osu,5.558,-0.180,art|culture and history,alone|couple|friends,low,GHS 0-50,Tue-Sun 10:00-18:00,,,,no,2026-12-28
+sample-a08,Sample Gallery 2,activity,gallery,Cantonments,5.581,-0.170,art,alone|couple|friends|family,low,GHS 0-40,Mon-Sat 10:00-19:00,,,,no,2026-12-28
+sample-a09,Sample Art Workshop 1,activity,workshop,East Legon,5.634,-0.163,art|family fun,alone|couple|friends|family,medium,GHS 150-280,Thu-Sun 11:00-17:00,,,,no,2026-12-28
+sample-a10,Sample Restaurant 1,activity,restaurant,Osu,5.555,-0.183,food,alone|couple|friends|family,medium,GHS 100-220,Daily 11:00-23:00,,,,no,2026-12-28
+sample-a11,Sample Restaurant 2,activity,restaurant,Airport Residential,5.606,-0.178,food,couple|friends|family,high,GHS 350-700,Daily 12:00-23:00,,,,no,2026-12-28
+sample-a12,Sample Street Food Spot 1,activity,street food,Osu,5.557,-0.184,food|nightlife,alone|couple|friends,low,GHS 20-70,Daily 17:00-01:00,,,,no,2026-12-28
+sample-a13,Sample Cafe 1,activity,cafe,Cantonments,5.579,-0.173,food|art,alone|couple|friends|family,low,GHS 40-90,Mon-Fri 07:30-20:00; Sat-Sun 09:00-20:00,,,,no,2026-12-28
+sample-a14,Sample Night Club 1,activity,night club,Osu,5.559,-0.181,nightlife,couple|friends,high,GHS 350-800,Thu-Sat 22:00-05:00,,,,no,2026-12-28
+sample-a15,Sample Live Music Bar 1,activity,bar,East Legon,5.637,-0.160,nightlife|food,alone|couple|friends,medium,GHS 120-280,Tue-Sun 18:00-02:00,,,,no,2026-12-28
+sample-a16,Sample Garden 1,activity,garden,Legon,5.651,-0.188,nature|family fun,alone|couple|friends|family,low,GHS 20-60,Daily 08:00-17:30,,,,no,2026-12-28
+sample-a17,Sample Nature Walk 1,activity,nature walk,Achimota,5.617,-0.228,nature,alone|couple|friends|family,low,GHS 30-80,Daily 07:00-17:00,,,,no,2026-12-28
+sample-a18,Sample Market 1,activity,market,Accra Central,5.547,-0.207,shopping|culture and history|food,alone|couple|friends|family,low,GHS 0-100,Mon-Sat 07:00-18:00,,,,no,2026-12-28
+sample-a19,Sample Shopping Centre 1,activity,shopping centre,Airport Residential,5.603,-0.182,shopping|family fun|food,alone|couple|friends|family,medium,GHS 100-300,Mon-Sat 10:00-21:00; Sun 12:00-20:00,,,,no,2026-12-28
+sample-a20,Sample Play Park 1,activity,play park,East Legon,5.638,-0.158,family fun,family,medium,GHS 100-180,Tue-Sun 10:00-19:00,,,,no,2026-12-28
+sample-s01,Sample Guest House 1,stay,guest house,Osu,5.557,-0.179,,alone|couple|friends|family,low,GHS 250-380,Daily 00:00-24:00,,,,no,2026-12-28
+sample-s02,Sample Hotel 1,stay,hotel,Osu,5.554,-0.181,,alone|couple|friends|family,medium,GHS 600-900,Daily 00:00-24:00,,,,no,2026-12-28
+sample-s03,Sample Hostel 1,stay,hostel,Jamestown,5.536,-0.210,,alone|friends,low,GHS 120-250,Daily 07:00-23:00,,,,no,2026-12-28
+sample-s04,Sample Beach Hotel 1,stay,hotel,Labadi,5.559,-0.147,,couple|friends|family,high,GHS 1500-2800,Daily 00:00-24:00,,,,no,2026-12-28
+sample-s05,Sample Guest House 2,stay,guest house,Labadi,5.562,-0.151,,alone|couple|friends|family,medium,GHS 450-700,Daily 06:00-24:00,,,,no,2026-12-28
+sample-s06,Sample Apartment 1,stay,apartment,Cantonments,5.582,-0.171,,couple|friends|family,high,GHS 1200-2000,Daily 08:00-20:00,,,,no,2026-12-28
+sample-s07,Sample Hotel 2,stay,hotel,Airport Residential,5.604,-0.179,,alone|couple|friends|family,high,GHS 1800-3500,Daily 00:00-24:00,,,,no,2026-12-28
+sample-s08,Sample Apartment 2,stay,apartment,East Legon,5.635,-0.162,,alone|couple|friends|family,medium,GHS 700-1000,Daily 08:00-22:00,,,,no,2026-12-28
+sample-s09,Sample Guest House 3,stay,guest house,Legon,5.649,-0.186,,alone|couple|friends|family,low,GHS 200-350,Daily 06:00-23:00,,,,no,2026-12-28

@@ -1,0 +1,8 @@
+# Never uploaded to the hosting service.
+.env*
+.next
+node_modules
+backups
+data/empty-searches.csv
+tests
+call-checklist.xlsx
